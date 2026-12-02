@@ -1,0 +1,123 @@
+.modal-caja {
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: 0 20px 80px #49374340;
+  background: var(--rosa-suave);
+  color: var(--texto);
+  padding: 32px;
+  width: min(480px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  text-align: center;
+  margin: auto;
+}
+
+.modal-caja::backdrop {
+  background: #a846707a;
+  backdrop-filter: blur(2px);
+}
+
+.modal-caja h2 {
+  font-size: 25px;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+  padding: 0 12px;
+  margin-bottom: 15px;
+}
+
+.modal-caja p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.modal-caja .error {
+  color: var(--error);
+}
+
+.modal-cerrar {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 23px;
+  line-height: 1;
+}
+
+.modal-cerrar:hover {
+  background: var(--rosa-claro);
+}
+
+.modal-icono {
+  display: grid;
+  place-items: center;
+  background: var(--rosa-claro);
+  border: 1px solid var(--borde);
+  color: var(--rosa-oscuro);
+  font-size: 33px;
+  font-weight: 700;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin: 12px auto;
+}
+
+.modal-botones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.etiqueta-codigo {
+  font-size: 13px;
+  font-weight: 700;
+  display: block;
+  text-align: left;
+  margin-top: 20px;
+  margin-bottom: 6px;
+}
+
+.entrada-codigo {
+  width: 100%;
+  font-size: 27px;
+  letter-spacing: 8px;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid #dfbfd0;
+  background: #fffbfd;
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.entrada-codigo[aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+.dato-contacto {
+  background: #fff0f5;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: var(--rosa-oscuro) !important;
+}
+
+@media (max-width: 480px) {
+  .modal-caja {
+    padding: 27px 20px;
+  }
+
+  .modal-caja h2 {
+    font-size: 22px;
+  }
+
+  .modal-botones .boton {
+    flex: 1;
+  }
+}

@@ -1,0 +1,210 @@
+.hero-formulario .hero-interior {
+  padding: 19px 0 26px;
+}
+
+.regresar {
+  font-size: 13px;
+  color: var(--rosa-oscuro);
+  font-weight: 650;
+}
+
+.regresar:hover {
+  text-decoration: underline;
+}
+
+.formulario {
+  width: min(850px, calc(100% - 32px));
+  margin: auto;
+}
+
+.formulario-fondo {
+  padding: 25px 0 36px;
+}
+
+.campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px 28px;
+  background: var(--rosa-suave);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #68475d0d;
+  padding: 25px 30px;
+}
+
+.form-intro {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--borde);
+  gap: 10px;
+}
+
+.form-intro h2 {
+  font-size: 20px;
+  letter-spacing: -0.4px;
+}
+
+.form-intro span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  align-self: start;
+}
+
+.campo label:not(.subir-foto) {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.campo small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.campo input:not([type="file"]),
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e4cbd6;
+  border-radius: 7px;
+  background: #fffbfd;
+  color: var(--texto);
+  font-size: 14px;
+  min-height: 41px;
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+  color: #987f90;
+}
+
+.opcional {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.subir-foto {
+  height: 112px;
+  border: 1.5px dashed #d89ab3;
+  border-radius: 9px;
+  background: #fff4f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  color: var(--rosa-oscuro);
+  cursor: pointer;
+  overflow: hidden;
+  padding: 7px;
+}
+
+.subir-foto:hover {
+  background: var(--rosa-claro);
+}
+
+.subir-foto strong {
+  font-size: 13px;
+}
+
+.subir-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.input-foto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.campo:focus-within .subir-foto {
+  outline: 2px solid #e8a4bf;
+  outline-offset: 2px;
+}
+
+.form-acciones {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  border-top: 1px solid var(--borde);
+  padding-top: 19px;
+}
+
+.formulario-error {
+  grid-column: 1 / -1;
+}
+
+.campo .boton-contacto {
+  align-self: flex-start;
+}
+
+.codigo {
+  background: #fff0f5;
+  border: 1px dashed #d89ab3;
+  border-radius: 10px;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--rosa-oscuro);
+  margin: 17px 0;
+}
+
+.codigo span {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.codigo strong {
+  font-size: 35px;
+  letter-spacing: 6px;
+  font-variant-numeric: tabular-nums;
+  user-select: all;
+}
+
+@media (max-width: 650px) {
+  .campos {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 17px;
+  }
+
+  .form-intro {
+    flex-wrap: wrap;
+  }
+
+  .form-acciones {
+    flex-wrap: wrap;
+  }
+
+  .form-acciones .boton {
+    flex: 1;
+  }
+
+  .foto-campo {
+    grid-row: auto;
+  }
+}
